@@ -5,13 +5,13 @@ const CACHE_VERSION = "app-1.3";
 const CACHE = "kinderbuechli-" + CACHE_VERSION;
 
 const ASSETS = [
-  "/",
-  "/index.html",
-  "/manifest.webmanifest",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
-  "/icons/apple-touch-icon.png",
-  "/icons/favicon-32.png"
+  "./",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/apple-touch-icon.png",
+  "./icons/favicon-32.png"
 ];
 
 self.addEventListener("install", (e) => {
@@ -37,7 +37,7 @@ self.addEventListener("fetch", (e) => {
 
   // App-Seite: immer aus dem Cache dieser Version (funktioniert offline im RTW)
   if (req.mode === "navigate") {
-    e.respondWith(caches.match("/index.html").then((r) => r || fetch(req)));
+    e.respondWith(caches.match("./index.html").then((r) => r || fetch(req)));
     return;
   }
 
