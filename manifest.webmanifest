@@ -1,16 +1,29 @@
 {
-  "name": "Kinderbüechli RDW",
-  "short_name": "Kinderbüechli",
-  "description": "Dosierungen und Entscheidungshilfe für Kindernotfälle – Rettungsdienst Winterthur",
-  "lang": "de-CH",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#EEF1F5",
-  "theme_color": "#0F4C9B",
-  "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
-  ]
+ "name": "Kinderbüechli RDW",
+ "short_name": "Kinderbüechli",
+ "description": "Dosierungen und Entscheidungshilfe für Kindernotfälle – Rettungsdienst Winterthur",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#EEF1F5",
+ "theme_color": "#0F4C9B",
+ "lang": "de-CH",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
 }
