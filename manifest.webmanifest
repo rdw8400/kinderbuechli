@@ -1,7 +1,7 @@
 {
  "name": "Kinderbüechli RDW",
  "short_name": "Kinderbüechli",
- "description": "Dosierungen und Entscheidungshilfe für Kindernotfälle – Rettungsdienst Winterthur",
+ "description": "Dosierungen und Entscheidungshilfe für Kindernotfälle – nur für den internen Gebrauch im Rettungsdienst Winterthur",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

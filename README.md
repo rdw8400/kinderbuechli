@@ -2,42 +2,25 @@
 
 **App:** https://rdw8400.github.io/kinderbuechli/
 
-Entscheidungshilfe für die präklinische Behandlung von Kindern beim Rettungsdienst Winterthur (RDW).
-Bei der Anfahrt Alter oder Gewicht eingeben, und die App zeigt die wichtigsten Parameter und Medikamentendosierungen der passenden Gewichtsklasse.
+**Nur für den internen Gebrauch im Rettungsdienst Winterthur.**
 
-- **Inhaltliche Grundlage:** Nachschlagewerk RDW Kindermedikamente, Version 3.2 (Stand 01/2027)
-- **App-Version:** 1.3
-- **Wichtig:** Die Farben der Gewichtsklassen entsprechen den Farben der Einsatztaschen und dürfen nicht verändert werden.
+Das Kinderbüechli ist ein Hilfsmittel für die Mitarbeitenden des Rettungsdienstes Winterthur. Die Inhalte sind auf die Abläufe, Kompetenzen und das Material des RDW abgestimmt und ohne diese Voraussetzungen nicht übertragbar. Eine Verwendung durch Dritte ist nicht vorgesehen; der RDW übernimmt dafür keine Verantwortung. Die Anwendung ersetzt nicht die fachliche Beurteilung im Einzelfall.
+
+Verantwortlich für den Inhalt: ärztliche Leitung Rettungsdienst Winterthur.
+Inhaltliche Grundlage: Nachschlagewerk RDW Kindermedikamente, Version 3.2 (Stand 01/2027). App-Version 1.4.
+Die Farben der Gewichtsklassen entsprechen den Farben der Einsatztaschen und dürfen nicht verändert werden.
 
 ## Aufbau
+Alle Dateien liegen bewusst auf einer Ebene (keine Unterordner), damit der Upload über den Browser funktioniert.
+Der frühere Ordner `icons/` wird nicht mehr verwendet und kann gelöscht werden.
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | Die ganze App (Inhalt, Logik, Design) in einer Datei |
-| `sw.js` | Service Worker: App funktioniert offline, Hinweis bei neuer Version |
-| `manifest.webmanifest` | Name und Icon, wenn die App auf dem Handy-Homescreen abgelegt wird |
-| `icons/` | App-Icon in verschiedenen Grössen |
-| `.nojekyll` | Sorgt dafür, dass GitHub Pages die Dateien unverändert ausliefert |
+| `index.html` | Die ganze App (Inhalt, Logik, Design); `APP_VERSION` bei jeder Änderung erhöhen |
+| `sw.js` | Offline-Speicher; `CACHE_VERSION` bei jeder Änderung ändern und mit hochladen |
+| `manifest.webmanifest`, `icon-*.png`, `apple-touch-icon.png`, `favicon-32.png` | Name und Icon auf dem Home-Bildschirm |
+| `*.woff2` | Schrift (Atkinson Hyperlegible Next), lokal für den Offline-Betrieb |
 | `CHANGELOG.md` | Was sich in welcher Version geändert hat |
 
 ## Neue Version veröffentlichen
-
-1. Änderungen in `index.html` machen und dort `APP_VERSION` erhöhen (z. B. `App 1.4`).
-2. In `sw.js` `CACHE_VERSION` gleich mitziehen (z. B. `app-1.4`). Ohne diesen Schritt bekommen installierte Handys die neue Version nicht angezeigt.
-3. Eintrag in `CHANGELOG.md` ergänzen.
-4. Commit und Push auf `main`. GitHub Pages veröffentlicht automatisch (dauert ca. 1 Minute).
-
-## Wichtig für Änderungen
-
-Alle Pfade sind relativ (z. B. `icons/icon-192.png`, nicht `/icons/...`), weil die App unter `/kinderbuechli/` läuft. Bitte so beibehalten.
-
-## Lokal testen
-
-```bash
-python3 -m http.server 8000
-# dann http://localhost:8000 öffnen
-```
-
-## Hinweis
-
-Die App ist eine Entscheidungshilfe und ersetzt nicht die klinische Beurteilung. Verantwortlich für den Inhalt ist die ärztliche Leitung des RDW.
+«Add file → Upload files» → alle Dateien hineinziehen → «Commit changes». Nach ca. 1–2 Minuten online.
