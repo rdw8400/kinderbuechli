@@ -7,7 +7,7 @@
 Das Kinderbüechli ist ein Hilfsmittel für die Mitarbeitenden des Rettungsdienstes Winterthur. Die Inhalte sind auf die Abläufe, Kompetenzen und das Material des RDW abgestimmt und ohne diese Voraussetzungen nicht übertragbar. Eine Verwendung durch Dritte ist nicht vorgesehen; der RDW übernimmt dafür keine Verantwortung. Die Anwendung ersetzt nicht die fachliche Beurteilung im Einzelfall.
 
 Verantwortlich für den Inhalt: ärztliche Leitung Rettungsdienst Winterthur.
-Inhaltliche Grundlage: Nachschlagewerk RDW Kindermedikamente, Version 3.2 (Stand 01/2027). App-Version 1.4.
+Inhaltliche Grundlage: Nachschlagewerk RDW Kindermedikamente, Version 3.3 (Stand 01/2027). App-Version 1.5.
 Die Farben der Gewichtsklassen entsprechen den Farben der Einsatztaschen und dürfen nicht verändert werden.
 
 ## Aufbau

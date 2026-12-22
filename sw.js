@@ -1,6 +1,6 @@
 /* Kinderbüechli RDW – Service Worker (Offline-Fähigkeit)
  * Bei jeder neuen Version CACHE_VERSION ändern – nur dann holen sich installierte Handys die neue Version. */
-const CACHE_VERSION = 'app-1.4-76d77c';
+const CACHE_VERSION = 'app-1.5-cf1729';
 const CACHE = 'kinderbuechli-' + CACHE_VERSION;
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-512-maskable.png", "apple-touch-icon.png", "favicon-32.png", "atkinson-hyperlegible-next-latin-400-normal.woff2", "atkinson-hyperlegible-next-latin-600-normal.woff2", "atkinson-hyperlegible-next-latin-700-normal.woff2", "atkinson-hyperlegible-next-latin-800-normal.woff2"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
